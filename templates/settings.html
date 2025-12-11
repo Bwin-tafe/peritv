@@ -34,6 +34,7 @@
             <select class="form-select" aria-label="Default select example" id="authBox2" name="exclude" ondblclick="moveL('authBox1','authBox2')" multiple>
             </select>
         </div>
+        <button type="button" onclick="moveAllR('authBox1','authBox2')">Exclude All</button> <button type="button" onclick="moveAllL('authBox1','authBox2')">Include All</button>
     </div>
     <label for="tag" class="form-label">Only include tag(s):</label>
     <div class="boxGrid">
@@ -50,6 +51,7 @@
             <select class="form-select" aria-label="Default select example" id="tagBox2" ondblclick="moveL('tagBox1','tagBox2')"  multiple>
             </select>
         </div>
+        <button type="button" onclick="moveAllR('tagBox1','tagBox2')">Exclude All</button> <button type="button" onclick="moveAllL('tagBox1','tagBox2')">Include All</button>
     </div>
     <label for="buffer"> Random Buffer size</label>
     <input type="number" class="form-control" name="buffer">
@@ -81,6 +83,41 @@
     }
 </style>
 <script>
+    function moveAllR(boxID1,boxID2) {
+    box1 = document.getElementById(boxID1)
+    box2 = document.getElementById(boxID2)    
+    
+    boxOptions = box1.length    
+
+    console.log(box1)
+    console.log(boxOptions)
+
+    while (box1.length > 0) {
+        // Append the *first* option (index 0) repeatedly
+        toMove = box1.options[0];
+        box2.appendChild(toMove);
+        // The length decreases automatically, and the next option becomes index 0
+    }
+
+    }
+    function moveAllL(boxID1,boxID2) {
+    box1 = document.getElementById(boxID1)
+    box2 = document.getElementById(boxID2)    
+    
+    boxOptions = box2.length    
+
+    console.log(box2)
+    console.log(boxOptions)
+
+    while (box2.length > 0) {
+        // Append the *first* option (index 0) repeatedly
+        toMove = box2.options[0];
+        box1.appendChild(toMove);
+        // The length decreases automatically, and the next option becomes index 0
+    }
+
+    }
+
     function moveR(boxID1,boxID2) {
     box1 = document.getElementById(boxID1)
     box2 = document.getElementById(boxID2)

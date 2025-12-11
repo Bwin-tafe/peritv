@@ -185,7 +185,7 @@
         }
 
         function onWaitReady(event) {
-            timeout = setTimeout(playVideo1,intialPlayData['startTime']);
+            timeout = setTimeout(playVideo1,intialPlayData['startTime'],intialPlayData);
         }
 
         function onPlayerStateChange(event) {
@@ -194,11 +194,11 @@
                 .then(response => response.json())
                 .then(data => { console.log(data) 
                     if (data['active']){
-                        player.loadVideoById(intialPlayData['video']['id'],data['startTime']);
+                        player.loadVideoById(data['video']['id'],data['startTime']);
                         updateDetails(data);
                     }
                     if (data['active'] == false){
-                        timeout = setTimeout(playVideo1,data['startTime']+1);                        
+                        timeout = setTimeout(playVideo1,data['startTime'],data);                     
                         console.log(data['startTime']);
                         updateDetails(data);
                     }                    
@@ -215,10 +215,9 @@
             });
         }
 
-        function playVideo1(){
+        function playVideo1(data){
             console.log("HIT")
-            player.cueVideoById(data['video']['id']);
-            player.playVideo()
+            player.loadVideoById(data['video']['id']);
             fetchSchedule()
         }
 
