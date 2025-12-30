@@ -401,3 +401,284 @@ TypeError: The view function for 'getCurrentVideo' did not return a valid respon
 192.168.0.186 - - [11/Dec/2025 15:57:46] "POST /currentVid HTTP/1.1" 200 -
 192.168.0.186 - - [11/Dec/2025 15:57:46] "POST /error HTTP/1.1" 200 -
 192.168.0.186 - - [11/Dec/2025 15:58:50] "GET /settings HTTP/1.1" 200 -
+ * Environment: production
+   WARNING: This is a development server. Do not use it in a production deployment.
+   Use a production WSGI server instead.
+ * Debug mode: off
+ * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+ * Running on http://192.168.0.110:7374/ (Press CTRL+C to quit)
+192.168.0.186 - - [12/Dec/2025 12:36:33] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:36:33] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:36:34] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 12:36:34] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:36:36] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 12:36:38] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 12:45:38] "GET /settings HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:45:39] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:45:40] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:45:40] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 12:45:40] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:45:41] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 12:46:12] "GET /settings HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:46:12] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:46:12] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:46:12] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 12:46:13] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 12:46:14] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 13:05:01] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 13:05:01] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 13:05:01] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 13:05:51] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 13:05:51] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 13:09:32] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 13:09:32] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 13:09:32] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 13:09:32] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 13:09:33] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 14:09:56] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 14:09:56] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 14:09:56] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 14:09:56] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 14:09:56] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 17:34:25] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 17:34:25] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 17:34:25] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 17:34:26] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 17:34:28] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 17:34:29] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 17:45:48] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 17:45:48] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 17:45:48] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [12/Dec/2025 17:46:35] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [12/Dec/2025 17:46:35] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 11:06:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 11:06:31] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 11:06:31] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 11:06:32] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 11:06:33] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 11:06:33] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 11:06:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 11:06:38] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 11:06:38] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 11:06:38] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 11:06:39] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:46:31] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:46:31] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:46:32] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:47:20] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:20] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:47:20] "POST /error HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:30] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:30] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:47:31] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:31] "POST /error HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:37] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:37] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:47:37] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:37] "POST /error HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:59] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:47:59] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:47:59] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:48:00] "POST /error HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:49:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:49:59] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:49:59] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:50:00] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:50:00] "POST /error HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:03] "GET /settings HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:34] "POST /newSchedule HTTP/1.1" 302 -
+127.0.0.1 - - [13/Dec/2025 13:51:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:34] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:34] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:51:34] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:35] "POST /error HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:37] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:37] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:51:38] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:51:38] "POST /error HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:52:04] "POST /newSchedule HTTP/1.1" 302 -
+127.0.0.1 - - [13/Dec/2025 13:52:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:52:04] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:52:04] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 13:52:04] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 13:52:06] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2025 17:52:47] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 17:52:47] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2025 17:52:47] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:40:25] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [13/Dec/2025 19:40:25] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [13/Dec/2025 19:40:25] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:40:26] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [13/Dec/2025 19:40:27] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:40:29] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:57:50] "GET /library HTTP/1.1" 200 -
+192.168.0.186 - - [13/Dec/2025 19:57:50] "GET /None HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:57:50] "GET /None HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:57:50] "GET /None HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:57:50] "GET /None HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:57:50] "GET /None HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:57:50] "GET /None HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:58:52] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [13/Dec/2025 19:58:52] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [13/Dec/2025 19:58:52] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [13/Dec/2025 19:58:52] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [13/Dec/2025 19:58:55] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 11:11:52] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 11:11:52] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 11:11:53] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 11:11:53] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 11:11:55] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 11:11:55] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 15:58:59] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 15:58:59] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 15:59:00] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 15:59:00] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 15:59:00] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 16:02:31] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 16:02:31] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 16:02:31] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 16:02:32] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 16:02:32] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 18:46:24] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 18:46:24] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 18:46:24] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 18:46:24] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 18:46:25] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 19:40:56] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 19:40:57] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 19:40:57] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 19:40:57] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 19:41:01] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 19:46:54] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 19:46:54] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 19:46:54] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [14/Dec/2025 19:46:54] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [14/Dec/2025 19:46:57] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [15/Dec/2025 20:22:29] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [15/Dec/2025 20:22:30] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [15/Dec/2025 20:22:30] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [15/Dec/2025 20:22:30] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [15/Dec/2025 20:22:32] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [15/Dec/2025 20:22:32] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [15/Dec/2025 21:24:36] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [15/Dec/2025 21:24:36] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [15/Dec/2025 21:24:36] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [15/Dec/2025 21:24:47] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [15/Dec/2025 21:24:47] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [16/Dec/2025 14:26:14] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2025 14:26:14] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2025 14:26:15] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [16/Dec/2025 14:26:15] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2025 14:26:17] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [16/Dec/2025 14:26:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2025 14:26:20] "POST /schedule HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2025 14:26:20] "POST /currentVid HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2025 14:26:20] "GET /null HTTP/1.1" 404 -
+127.0.0.1 - - [16/Dec/2025 14:26:21] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [17/Dec/2025 07:20:44] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 07:20:44] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 07:20:44] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [17/Dec/2025 07:20:44] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 07:20:46] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [17/Dec/2025 07:20:50] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [17/Dec/2025 20:14:52] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 20:14:52] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 20:14:52] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [17/Dec/2025 20:14:52] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 20:14:53] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 20:14:53] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [17/Dec/2025 20:15:57] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 20:15:57] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 20:15:57] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [17/Dec/2025 20:15:57] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [17/Dec/2025 20:15:58] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [18/Dec/2025 16:00:56] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [18/Dec/2025 16:00:56] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [18/Dec/2025 16:00:57] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [18/Dec/2025 16:00:58] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [18/Dec/2025 16:00:58] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [18/Dec/2025 16:00:58] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [18/Dec/2025 16:00:58] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [18/Dec/2025 18:57:15] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [18/Dec/2025 18:57:15] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [18/Dec/2025 18:57:15] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [18/Dec/2025 18:57:15] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [18/Dec/2025 18:57:18] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [19/Dec/2025 17:06:51] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [19/Dec/2025 17:06:52] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [19/Dec/2025 19:21:06] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [19/Dec/2025 19:21:06] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [19/Dec/2025 19:21:07] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [19/Dec/2025 19:21:07] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [19/Dec/2025 19:21:08] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [19/Dec/2025 19:21:08] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [21/Dec/2025 20:22:09] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [21/Dec/2025 20:22:09] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [21/Dec/2025 20:22:09] "GET /null HTTP/1.1" 404 -
+[2025-12-21 20:22:09,998] ERROR in app: Exception on /currentVid [POST]
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/flask/app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/lib/python3/dist-packages/flask/app.py", line 1516, in full_dispatch_request
+    return self.finalize_request(rv)
+  File "/usr/lib/python3/dist-packages/flask/app.py", line 1535, in finalize_request
+    response = self.make_response(rv)
+  File "/usr/lib/python3/dist-packages/flask/app.py", line 1698, in make_response
+    raise TypeError(
+TypeError: The view function for 'getCurrentVideo' did not return a valid response. The function either returned None or ended without a return statement.
+192.168.0.186 - - [21/Dec/2025 20:22:10] "POST /currentVid HTTP/1.1" 500 -
+192.168.0.186 - - [21/Dec/2025 20:22:10] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [21/Dec/2025 20:22:10] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [22/Dec/2025 20:05:17] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [22/Dec/2025 20:05:18] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [22/Dec/2025 20:05:18] "GET /null HTTP/1.1" 404 -
+[2025-12-22 20:05:18,567] ERROR in app: Exception on /currentVid [POST]
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/flask/app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/lib/python3/dist-packages/flask/app.py", line 1516, in full_dispatch_request
+    return self.finalize_request(rv)
+  File "/usr/lib/python3/dist-packages/flask/app.py", line 1535, in finalize_request
+    response = self.make_response(rv)
+  File "/usr/lib/python3/dist-packages/flask/app.py", line 1698, in make_response
+    raise TypeError(
+TypeError: The view function for 'getCurrentVideo' did not return a valid response. The function either returned None or ended without a return statement.
+192.168.0.186 - - [22/Dec/2025 20:05:18] "POST /currentVid HTTP/1.1" 500 -
+192.168.0.186 - - [22/Dec/2025 20:05:19] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.186 - - [22/Dec/2025 20:05:25] "GET /settings HTTP/1.1" 200 -
+192.168.0.186 - - [22/Dec/2025 20:06:11] "POST /newSchedule HTTP/1.1" 302 -
+192.168.0.186 - - [22/Dec/2025 20:06:11] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [22/Dec/2025 20:06:11] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [22/Dec/2025 20:06:11] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [22/Dec/2025 20:06:11] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [22/Dec/2025 20:06:12] "POST /error HTTP/1.1" 200 -
+192.168.0.186 - - [24/Dec/2025 07:07:53] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [24/Dec/2025 07:07:53] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [24/Dec/2025 07:07:54] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [24/Dec/2025 07:08:00] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:21:21] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:21:21] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:21:21] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [28/Dec/2025 20:21:30] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:21:54] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:21:54] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:21:54] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [28/Dec/2025 20:21:54] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:22:38] "GET / HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:22:38] "POST /schedule HTTP/1.1" 200 -
+192.168.0.186 - - [28/Dec/2025 20:22:39] "GET /null HTTP/1.1" 404 -
+192.168.0.186 - - [28/Dec/2025 20:22:39] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.81 - - [28/Dec/2025 23:12:08] "GET / HTTP/1.1" 200 -
+192.168.0.81 - - [28/Dec/2025 23:12:08] "POST /schedule HTTP/1.1" 200 -
+192.168.0.81 - - [28/Dec/2025 23:12:08] "GET /null HTTP/1.1" 404 -
+192.168.0.81 - - [28/Dec/2025 23:12:08] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.81 - - [28/Dec/2025 23:12:09] "POST /error HTTP/1.1" 200 -
+192.168.0.81 - - [28/Dec/2025 23:12:09] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.81 - - [29/Dec/2025 07:05:43] "POST /schedule HTTP/1.1" 200 -
+192.168.0.81 - - [29/Dec/2025 07:05:43] "POST /currentVid HTTP/1.1" 200 -
+192.168.0.81 - - [29/Dec/2025 07:05:44] "POST /error HTTP/1.1" 200 -
